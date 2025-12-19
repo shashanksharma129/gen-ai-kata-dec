@@ -1,0 +1,13 @@
+users:
+  - username: "analyst"
+    name: "Reporting Analyst"
+    password: "password123" # In a real app, hash this!
+    role: "Reporting Analyst"
+  - username: "manager"
+    name: "Support Manager"
+    password: "managerpass"
+    role: "Support Manager"
+  - username: "cxo"
+    name: "Chief Experience Officer"
+    password: "cxopass"
+    role: "CXO"
