@@ -1,5 +1,8 @@
 # Support Operations Performance Reporting Dashboard
 
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://gen-ai-kata-dec-ffp8dr7uwme7tubvzhvnfu.streamlit.app/)
+
+
 A Streamlit-based dashboard for monitoring support operations KPIs, featuring role-based access control, data cleaning, and export functionality.
 
 ## Features
@@ -45,3 +48,5 @@ To run all unit and integration tests:
 ```bash
 uv run python -m unittest discover tests
 ```
+
+
